@@ -1,0 +1,1 @@
+{"version":3,"file":"static/css/main.0cb462cd.css","mappings":"AAAA,KAAO,QAAQ,CAAE,SAAW,CAC5B,OAAS,cAAgB,CACzB,MAAsB,qBAAqB,CAAE,iBAAiB,CAAE,YAAY,CAApE,YAAsE","sources":["index.css"],"sourcesContent":["body { margin:0; padding:0; }\nbutton { cursor:pointer; }\n.card { padding:12px; border:1px solid #eee; border-radius:8px; margin:8px 0; }\n"],"names":[],"sourceRoot":""}
